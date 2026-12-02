@@ -118,10 +118,10 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 
 <div align="center">
 
-<img height="165" src="https://gh-stats.deoxy.dev/api?username=YOUR_GITHUB_USERNAME&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=F59E0B&text_color=C9D1D9" />
-<img height="165" src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&stroke=2DD4BF&ring=F59E0B&fire=F59E0B&currStreakLabel=2DD4BF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8A8F9C" />
+<img height="165" src="https://gh-stats.deoxy.dev/api?username=mrzack39&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=F59E0B&text_color=C9D1D9" />
+<img height="165" src="https://streak-stats.demolab.com/?user=mrzack39&hide_border=true&background=0D1117&stroke=2DD4BF&ring=F59E0B&fire=F59E0B&currStreakLabel=2DD4BF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8A8F9C" />
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/mrzack39/mrzack39/output/github-contribution-grid-snake.svg" width="100%"/>
 
 </div>
 
@@ -130,7 +130,6 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 <img src="https://capsule-x-nu.vercel.app/api/capsule?type=wave2&color=F59E0B,2DD4BF&text=&width=1200&height=140&enableGlow=true" width="100%"/>
 
 <div align="center">
-
 **Let's talk shop or work together**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
