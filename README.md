@@ -121,8 +121,7 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 <img height="165" src="https://gh-stats.deoxy.dev/api?username=RJ-SHANOO&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=F59E0B&text_color=C9D1D9" />
 <img height="165" src="https://streak-stats.demolab.com/?user=RJ-SHANOO&hide_border=true&background=0D1117&stroke=2DD4BF&ring=F59E0B&fire=F59E0B&currStreakLabel=2DD4BF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8A8F9C" />
 
-<img src="https://raw.githubusercontent.com/RJ-SHANOO/RJ-SHANOO/output/github-contribution-grid-snake.svg" width="100%"/>
-
+<img src="https://raw.githubusercontent.com/RJ-SHANOO/RJ-SHANOO/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </div>
 
 <br>
