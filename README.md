@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=1000&color=2DD4BF&background=0D1117&center=true&vCenter=true&width=700&height=60&lines=Muhammad+Aashan" alt="Name" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=34&duration=3000&pause=1000&color=2DD4BF&background=0D1117&center=true&vCenter=true&width=700&height=60&lines=Muhammad+Aashan+Ghafoor" alt="Name" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=F59E0B&background=0D1117&center=true&vCenter=true&width=700&height=40&lines=Software+Engineer;Development+Team+Lead+%40+UIPS+Global;React+%7C+Node.js+%7C+TypeScript;PostgreSQL+%7C+Prisma+%7C+MongoDB" alt="Typing SVG" />
 
@@ -12,8 +12,8 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://muhammadaashanghafoorportfolio-five.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-aashan-ghafoor-b76090289/)
 [![Gmail](https://img.shields.io/badge/maashanghafoor-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maashanghafoor@gmail.com)
 [![Outlook](https://img.shields.io/badge/itp1-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:itp1@uniqueipsolutions.com)
 
@@ -104,8 +104,8 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 
 <div align="center">
 
-![Total Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DYOUR_GITHUB_USERNAME%26type%3Djson&query=%24.totalContributions&label=Total%20Contributions&style=for-the-badge&labelColor=2DD4BF&color=0D1117)
-![Longest Streak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DYOUR_GITHUB_USERNAME%26type%3Djson&query=%24.longestStreak.length&suffix=%20days&label=Longest%20Streak&style=for-the-badge&labelColor=7C3AED&color=0D1117)
+![Total Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DRJ-SHANOO%26type%3Djson&query=%24.totalContributions&label=Total%20Contributions&style=for-the-badge&labelColor=2DD4BF&color=0D1117)
+![Longest Streak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3DRJ-SHANOO%26type%3Djson&query=%24.longestStreak.length&suffix=%20days&label=Longest%20Streak&style=for-the-badge&labelColor=7C3AED&color=0D1117)
 ![](https://img.shields.io/badge/2+-Years%20Experience-0D1117?style=for-the-badge&labelColor=F59E0B&color=0D1117)
 ![](https://img.shields.io/badge/Team%20Lead-UIPS%20Global-0D1117?style=for-the-badge&labelColor=2DD4BF&color=0D1117)
 ![](https://img.shields.io/badge/Instructor-NVTTC-0D1117?style=for-the-badge&labelColor=7C3AED&color=0D1117)
@@ -118,10 +118,10 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 
 <div align="center">
 
-<img height="165" src="https://gh-stats.deoxy.dev/api?username=mrzack39&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=F59E0B&text_color=C9D1D9" />
-<img height="165" src="https://streak-stats.demolab.com/?user=mrzack39&hide_border=true&background=0D1117&stroke=2DD4BF&ring=F59E0B&fire=F59E0B&currStreakLabel=2DD4BF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8A8F9C" />
+<img height="165" src="https://gh-stats.deoxy.dev/api?username=RJ-SHANOO&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=F59E0B&text_color=C9D1D9" />
+<img height="165" src="https://streak-stats.demolab.com/?user=RJ-SHANOO&hide_border=true&background=0D1117&stroke=2DD4BF&ring=F59E0B&fire=F59E0B&currStreakLabel=2DD4BF&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8A8F9C" />
 
-<img src="https://raw.githubusercontent.com/mrzack39/mrzack39/output/github-contribution-grid-snake.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/RJ-SHANOO/RJ-SHANOO/output/github-contribution-grid-snake.svg" width="100%"/>
 
 </div>
 
@@ -130,15 +130,15 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 <img src="https://capsule-x-nu.vercel.app/api/capsule?type=wave2&color=F59E0B,2DD4BF&text=&width=1200&height=140&enableGlow=true" width="100%"/>
 
 <div align="center">
-**Let's talk shop or work together**
+Let's talk shop or work together
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://muhammadaashanghafoorportfolio-five.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-aashan-ghafoor-b76090289/)
 [![Gmail](https://img.shields.io/badge/maashanghafoor-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maashanghafoor@gmail.com)
 [![Outlook](https://img.shields.io/badge/itp1-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:itp1@uniqueipsolutions.com)
 
 If a repo helped you, a ⭐ makes my day.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=2DD4BF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/YOUR_GITHUB_USERNAME)
+[![Profile Views](https://komarev.com/ghpvc/?username=RJ-SHANOO&color=2DD4BF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/RJ-SHANOO)
 
 </div>
