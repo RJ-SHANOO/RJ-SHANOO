@@ -130,8 +130,9 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 <img src="https://capsule-x-nu.vercel.app/api/capsule?type=wave2&color=F59E0B,2DD4BF&text=&width=1200&height=140&enableGlow=true" width="100%"/>
 
 <div align="center">
-Let's talk shop or work together
-
+  
+**Let's talk shop or work together
+**
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://muhammadaashanghafoorportfolio-five.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-aashan-ghafoor-b76090289/)
 [![Gmail](https://img.shields.io/badge/maashanghafoor-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maashanghafoor@gmail.com)
