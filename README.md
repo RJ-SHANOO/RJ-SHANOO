@@ -100,6 +100,7 @@ I care about writing code that's clean, maintainable, and solves the actual prob
 ![GitHub](https://img.shields.io/badge/GitHub-F59E0B?style=for-the-badge&logo=github&logoColor=0D1117)
 
 <br>
+
 ## Highlights
 
 <div align="center">
